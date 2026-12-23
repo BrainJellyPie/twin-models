@@ -1,0 +1,8 @@
+__pycache__/
+data_cache/
+lcdb/
+raw/
+results/
+figures/
+experiment_data_*.npy
+tables.txt
